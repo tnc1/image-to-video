@@ -1,0 +1,23 @@
+# Environment and secrets
+.venv/
+.env
+
+# Python caches
+__pycache__/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# ffmpeg binaries (GPL build, ~160 MB): install separately, see README
+bin/
+
+# Generated output (reproducible with the scripts)
+videos/
+tours/*/clips/
+*.mp4.tmp
+*.tmp.mp4
+
+# Videos are large; only the finished demo tour is committed
+*.mp4
+!tours/demo/tour.mp4

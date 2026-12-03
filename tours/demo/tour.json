@@ -1,0 +1,49 @@
+{
+  "seed": 3191888104,
+  "look": "Vivid pop",
+  "hook": "Come tour this\nhome with me",
+  "transitions": [
+    "circleopen",
+    "slideup",
+    "circleopen",
+    "smoothleft"
+  ],
+  "length_s": 13.4,
+  "shots": [
+    {
+      "key": "exterior",
+      "label": "",
+      "moment": "The interior lights switch on window by window, from left to right, starting at about 0.5 seconds, until every window glows warm amber",
+      "photo": "photos/01_exterior.jpg",
+      "clip": "clips/01_exterior.mp4"
+    },
+    {
+      "key": "living",
+      "label": "The living room",
+      "moment": "At about 0.5 seconds the TV switches on, showing a calm ocean sunset, and the floor lamp clicks on with a warm glow",
+      "photo": "photos/02_living.jpg",
+      "clip": "clips/02_living.mp4"
+    },
+    {
+      "key": "kitchen",
+      "label": "The kitchen",
+      "moment": "At about 0.5 seconds the three pendant lights flick on one after another, and thin steam rises from the coffee cup",
+      "photo": "photos/03_kitchen.jpg",
+      "clip": "clips/03_kitchen.mp4"
+    },
+    {
+      "key": "bedroom",
+      "label": "The main bedroom",
+      "moment": "From the start, a breeze lifts the sheer curtains so they billow into the room, and golden morning sunlight sweeps across the bed",
+      "photo": "photos/04_bedroom.jpg",
+      "clip": "clips/04_bedroom.mp4"
+    },
+    {
+      "key": "terrace",
+      "label": "The terrace",
+      "moment": "At about 0.5 seconds the string lights switch on with a warm glow, and a gentle breeze ripples the pool so it sparkles",
+      "photo": "photos/05_terrace.jpg",
+      "clip": "clips/05_terrace.mp4"
+    }
+  ]
+}
